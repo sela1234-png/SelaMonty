@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Museum</title>
+    <link rel="stylesheet" href="../src/output.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="bg-bg-body font-poppins">
+    <header class="sticky top-0 z-30">
+        <div class="top-nav container-fluid  w-full h-10 flex items-center  justify-between p-7  bg-main-color ">
+            <div class="left-side  flex gap-3  ml-10 ">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M14 9.3V12.2H16.6C16.8 12.2 16.9 12.4 16.9 12.6L16.5 14.5C16.5 14.6 16.3 14.7 16.2 14.7H14V22H11V14.8H9.3C9.1 14.8 9 14.7 9 14.5V12.6C9 12.4 9.1 12.3 9.3 12.3H11V9C11 7.3 12.3 6 14 6H16.7C16.9 6 17 6.1 17 6.3V8.7C17 8.9 16.9 9 16.7 9H14.3C14.1 9 14 9.1 14 9.3Z"
+                        stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" />
+                    <path d="M15 22H9C4 22 2 20 2 15V9C2 4 4 2 9 2H15C20 2 22 4 22 9V15C22 20 20 22 15 22Z"
+                        stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M2 8.5C2 5 4 3.5 7 3.5H17C20 3.5 22 5 22 8.5V15.5C22 19 20 20.5 17 20.5H7" stroke="white"
+                        stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M17 9L13.87 11.5C12.84 12.32 11.15 12.32 10.12 11.5L7 9" stroke="white" stroke-width="1.5"
+                        stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M2 16.5H8" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    <path d="M2 12.5H5" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+            </div>
+            <div class="right-side  mr-10 text-white flex gap-3  ">
+                <p>English (UK)</p>
+                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                </svg>
+            </div>
+
+        </div>
+        <div class="nav-bar-menu  w-full  h-25 bg-bg-body  flex   items-center justify-between p-5 ">
+            <div class="logo w-[30%] ml-10  ">
+                <img width="80px" height="70px" src="../img/monty.png" alt="">
+            </div>
+            <div class="search-bar w-[20%] mr-10">
+
+                <form class="max-w-full ">
+                    <label for="search" class="block mb-2.5 text-sm font-medium text-heading sr-only ">What are you
+                        looking for?</label>
+                    <div class="relative">
+                        <div class="absolute inset-y-0 start-0 flex items-center ps-3 pointer-events-none">
+
+                        </div>
+                        <input type="search" id="search"
+                            class="block w-full p-3 ps-9 bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base  placeholder:text-body"
+                            placeholder="What are you looking for?" required />
+                        <button type="button"
+                            class=" btn-explore    absolute end-1.5 bottom-1.5 text-white bg-main-color box-border border border-transparent  leading-5 rounded text-xs px-2 py-1.5 ">
+                            <svg width="18" height="18" viewBox="0 0 18 18" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M8.625 15.75C12.56 15.75 15.75 12.56 15.75 8.625C15.75 4.68997 12.56 1.5 8.625 1.5C4.68997 1.5 1.5 4.68997 1.5 8.625C1.5 12.56 4.68997 15.75 8.625 15.75Z"
+                                    stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M16.5 16.5L15 15" stroke="white" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+
+                        </button>
+                    </div>
+                </form>
+            </div>
+            <div class="w-[35%]  h-full flex  items-center justify-center">
+                <ul class="flex gap-10">
+                    <li><a href="../index.html">Explore</a></li>
+                    <li><a href="" class="text-main-color">Museum</a></li>
+                    <li><a href="./eventDetail.html">Events</a></li>
+                    <li><a href="">About us</a></li>
+                    <li><a href="" class=" uppercase">faq</a></li>
+                </ul>
+            </div>
+            <div class="profile w-[20%]  mx-auto my-2.5 flex justify-end gap-3 mr-10 ">
+                <div class="relative h-10 flex items-center">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 6.44V9.77" stroke="#3A3A3A" stroke-width="1.5" stroke-miterlimit="10"
+                            stroke-linecap="round" />
+                        <path d="M12 6.44V9.77" stroke="black" stroke-opacity="0.2" stroke-width="1.5"
+                            stroke-miterlimit="10" stroke-linecap="round" />
+                        <path
+                            d="M12.02 2C8.33999 2 5.35999 4.98 5.35999 8.66V10.76C5.35999 11.44 5.07999 12.46 4.72999 13.04L3.45999 15.16C2.67999 16.47 3.21999 17.93 4.65999 18.41C9.43999 20 14.61 20 19.39 18.41C20.74 17.96 21.32 16.38 20.59 15.16L19.32 13.04C18.97 12.46 18.69 11.43 18.69 10.76V8.66C18.68 5 15.68 2 12.02 2Z"
+                            stroke="#3A3A3A" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" />
+                        <path
+                            d="M12.02 2C8.33999 2 5.35999 4.98 5.35999 8.66V10.76C5.35999 11.44 5.07999 12.46 4.72999 13.04L3.45999 15.16C2.67999 16.47 3.21999 17.93 4.65999 18.41C9.43999 20 14.61 20 19.39 18.41C20.74 17.96 21.32 16.38 20.59 15.16L19.32 13.04C18.97 12.46 18.69 11.43 18.69 10.76V8.66C18.68 5 15.68 2 12.02 2Z"
+                            stroke="black" stroke-opacity="0.2" stroke-width="1.5" stroke-miterlimit="10"
+                            stroke-linecap="round" />
+                        <path
+                            d="M15.33 18.82C15.33 20.65 13.83 22.15 12 22.15C11.09 22.15 10.25 21.77 9.65001 21.17C9.05001 20.57 8.67001 19.73 8.67001 18.82"
+                            stroke="#3A3A3A" stroke-width="1.5" stroke-miterlimit="10" />
+                        <path
+                            d="M15.33 18.82C15.33 20.65 13.83 22.15 12 22.15C11.09 22.15 10.25 21.77 9.65001 21.17C9.05001 20.57 8.67001 19.73 8.67001 18.82"
+                            stroke="black" stroke-opacity="0.2" stroke-width="1.5" stroke-miterlimit="10" />
+                    </svg>
+                    <div
+                        class="noti absolute top-2 -right-2 text-[8px] text-bg-body w-5 bg-main-color py-[2px]rounded-2xl flex justify-center rounded-2xl">
+                        99+
+                    </div>
+                </div>
+
+                <div class="profile-img w-30 h-8 flex justify-center items-center gap-2">
+                    <img class="w-8" src="../img/profile.png" alt="">
+                    <p>Sela Pat</p>
+                </div>
+            </div>
+        </div>
+    </header>
+    <section class=" w-full h-auto relative ">
+        <img class="h-149 object-fill  w-full" src="../img/musuem1.png" alt="">
+        <h3 class="absolute top-60  left-[33%] text-5xl text-white  font-semibold">
+            Explore Our Collection
+        </h3>
+        <p class="absolute left-[30%] w-160  text-center  top-75 text-white text-[20px]  ">
+            Discover thousands
+            of
+            artworks
+            spanning
+            centuries of
+            human
+            creativity and
+            expression.</p>
+    </section>
+    <section class="near-you w-[93%] mx-auto mt-13">
+        <h3 class="text-text-color font-semibold text-2xl"> Museums <span class="underline text-main-color">Near
+                You</span>
+        </h3>
+
+        <div class="flex justify-between">
+            <div class="flex gap-4">
+                <input class="w-170  p-3  rounded-2xl border-gray-500 mt-8 placeholder-gray-400 " type="text" name=""
+                    id="" placeholder="Enter your location or current location">
+                <button class=" bg-main-color text-white font-bold  rounded flex h-fit  py-3 px-3 mt-8">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M16 26C21.5228 26 26 21.5228 26 16C26 10.4772 21.5228 6 16 6C10.4772 6 6 10.4772 6 16C6 21.5228 10.4772 26 16 26Z"
+                            stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                        <path
+                            d="M16 20C18.2091 20 20 18.2091 20 16C20 13.7909 18.2091 12 16 12C13.7909 12 12 13.7909 12 16C12 18.2091 13.7909 20 16 20Z"
+                            stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                        <path d="M16 5.33329V2.66663" stroke="white" stroke-width="1.5" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <path d="M5.33335 16H2.66669" stroke="white" stroke-width="1.5" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <path d="M16 26.6666V29.3333" stroke="white" stroke-width="1.5" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <path d="M26.6667 16H29.3334" stroke="white" stroke-width="1.5" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+
+                </button>
+            </div>
+            <div class="flex gap-5 items-center mt-8">
+                <span>Distance : </span>
+                <div class="flex gap-10 border border-gray-500 rounded-2xl h-10 p-7  items-center">
+                    <p>Within 5 km</p>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M16.6 7.45837L11.1667 12.8917C10.525 13.5334 9.47503 13.5334 8.83336 12.8917L3.40002 7.45837"
+                            stroke="#424851" stroke-width="1.25" stroke-miterlimit="10" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+
+                </div>
+            </div>
+
+
+        </div>
+
+        </div>
+        <div class=" w-full h-auto  mt-10">
+            <div class="overflow-hidden  border border-gray-400">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3908.8611288955417!2d104.86938117481722!3d11.561811588638786!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x310951000d863dcf%3A0xd353db7382009fab!2sDAI%20EK%20SPORT%20-%20RATANA%20PLAZA!5e0!3m2!1skm!2skh!4v1771740033981!5m2!1skm!2skh"
+                    width="2000" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+    </section>
+    <section class=" w-[93%] mx-auto my-13">
+        <h3 class="text-text-color font-semibold text-2xl"> Museums <span class="underline text-main-color">In Your
+                Area</span>
+        </h3>
+        <div class="card-conatiner w-full  h-auto mt-10 flex gap-[4%] flex-wrap">
+            <div class="card w-[48%] h-50 flex gap-5 shadow-xl rounded-md overflow-hidden mb-[4%] ">
+                <img class="h-full w-[30%] bg-cover" src="../img/MusuemArea1.png" alt="">
+                <div class="right-side  w-[70%]  p-3">
+                    <div class="flex  justify-between w-full">
+                        <div>
+                            <h3 class="text-lg my-2">National Museum</h3>
+                            <div class="w-10 h-0.5 rounded-2xl bg-main-color"></div>
+                        </div>
+                        <div class="w-9 h-9 rounded-full shadow-xl    bg-bg-body flex justify-center items-center">
+                            <svg class="" width="18" height="18" viewBox="0 0 21 21" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M10.5341 17.3705C10.2503 17.4707 9.78289 17.4707 9.49909 17.3705C7.0784 16.5441 1.66943 13.0967 1.66943 7.25372C1.66943 4.67444 3.74788 2.58765 6.31046 2.58765C7.82965 2.58765 9.17355 3.3222 10.0166 4.45741C10.8597 3.3222 12.2119 2.58765 13.7228 2.58765C16.2853 2.58765 18.3638 4.67444 18.3638 7.25372C18.3638 13.0967 12.9548 16.5441 10.5341 17.3705Z"
+                                    stroke="#B50000" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                    </div>
+                    <p class="flex gap-2 my-3">
+                        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M9 10.0726C10.2924 10.0726 11.34 9.02492 11.34 7.73258C11.34 6.44023 10.2924 5.39258 9 5.39258C7.70766 5.39258 6.66 6.44023 6.66 7.73258C6.66 9.02492 7.70766 10.0726 9 10.0726Z"
+                                stroke="#B50000" stroke-width="1.5" />
+                            <path
+                                d="M2.71527 6.3675C4.19277 -0.127498 13.8153 -0.119998 15.2853 6.375C16.1478 10.185 13.7778 13.41 11.7003 15.405C10.1928 16.86 7.80777 16.86 6.29277 15.405C4.22277 13.41 1.85277 10.1775 2.71527 6.3675Z"
+                                stroke="#B50000" stroke-width="1.5" />
+                        </svg>
+                        <span>Teuk Thlar, Phnom Penh</span>
+                        <span class="  ml-1 py-0.5 px-3 rounded-2xl bg-[#ffe8e6] text-main-color"> 2.5 km</span>
+
+                    </p>
+                    <p class="flex gap-2 my-3">
+                        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M16.5 9C16.5 13.14 13.14 16.5 9 16.5C4.86 16.5 1.5 13.14 1.5 9C1.5 4.86 4.86 1.5 9 1.5C13.14 1.5 16.5 4.86 16.5 9Z"
+                                stroke="#B50000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                            <path
+                                d="M11.7825 11.3851L9.4575 9.99757C9.0525 9.75757 8.7225 9.18007 8.7225 8.70757V5.63257"
+                                stroke="#B50000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+
+                        <span>Open today:</span>
+                        <span class="font-bold text-text-color">10AM - 5PM</span>
+
+                    </p>
+                    <p class="flex justify-between">
+                        <span class="flex gap-2">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M11.4417 2.92495L12.9083 5.85828C13.1083 6.26662 13.6417 6.65828 14.0917 6.73328L16.75 7.17495C18.45 7.45828 18.85 8.69162 17.625 9.90828L15.5583 11.975C15.2083 12.325 15.0167 13 15.125 13.4833L15.7167 16.0416C16.1833 18.0666 15.1083 18.85 13.3167 17.7916L10.825 16.3166C10.375 16.05 9.63333 16.05 9.175 16.3166L6.68333 17.7916C4.9 18.85 3.81667 18.0583 4.28333 16.0416L4.875 13.4833C4.98333 13 4.79167 12.325 4.44167 11.975L2.375 9.90828C1.15833 8.69162 1.55 7.45828 3.25 7.17495L5.90833 6.73328C6.35 6.65828 6.88333 6.26662 7.08333 5.85828L8.55 2.92495C9.35 1.33328 10.65 1.33328 11.4417 2.92495Z"
+                                    fill="#FFDE26" stroke="#FFDE26" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                            <span class="text-main-color font-semibold">4.8</span>
+                            <span>(100+)</span></span>
+                        <button class=" py-1 px-3 rounded-md bg-main-color text-white font-semibold ">View
+                            Detail</button>
+
+                    </p>
+                </div>
+
+
+            </div>
+            <div class="card w-[48%] h-50 flex gap-5 shadow-xl rounded-md overflow-hidden ">
+                <img class="h-full w-[30%] bg-cover" src="../img/museumArea2.png" alt="">
+                <div class="right-side  w-[70%]  p-3">
+                    <div class="flex  justify-between w-full">
+                        <div>
+                            <h3 class="text-lg my-2">National Museum</h3>
+                            <div class="w-10 h-0.5 rounded-2xl bg-main-color"></div>
+                        </div>
+                        <div class="w-9 h-9 rounded-full shadow-xl    bg-bg-body flex justify-center items-center">
+                            <svg class="" width="18" height="18" viewBox="0 0 21 21" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M10.5341 17.3705C10.2503 17.4707 9.78289 17.4707 9.49909 17.3705C7.0784 16.5441 1.66943 13.0967 1.66943 7.25372C1.66943 4.67444 3.74788 2.58765 6.31046 2.58765C7.82965 2.58765 9.17355 3.3222 10.0166 4.45741C10.8597 3.3222 12.2119 2.58765 13.7228 2.58765C16.2853 2.58765 18.3638 4.67444 18.3638 7.25372C18.3638 13.0967 12.9548 16.5441 10.5341 17.3705Z"
+                                    stroke="#B50000" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                    </div>
+                    <p class="flex gap-2 my-3">
+                        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M9 10.0726C10.2924 10.0726 11.34 9.02492 11.34 7.73258C11.34 6.44023 10.2924 5.39258 9 5.39258C7.70766 5.39258 6.66 6.44023 6.66 7.73258C6.66 9.02492 7.70766 10.0726 9 10.0726Z"
+                                stroke="#B50000" stroke-width="1.5" />
+                            <path
+                                d="M2.71527 6.3675C4.19277 -0.127498 13.8153 -0.119998 15.2853 6.375C16.1478 10.185 13.7778 13.41 11.7003 15.405C10.1928 16.86 7.80777 16.86 6.29277 15.405C4.22277 13.41 1.85277 10.1775 2.71527 6.3675Z"
+                                stroke="#B50000" stroke-width="1.5" />
+                        </svg>
+                        <span>Teuk Thlar, Phnom Penh</span>
+                        <span class="  ml-1 py-0.5 px-3 rounded-2xl bg-[#ffe8e6] text-main-color"> 2.5 km</span>
+
+                    </p>
+                    <p class="flex gap-2 my-3">
+                        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M16.5 9C16.5 13.14 13.14 16.5 9 16.5C4.86 16.5 1.5 13.14 1.5 9C1.5 4.86 4.86 1.5 9 1.5C13.14 1.5 16.5 4.86 16.5 9Z"
+                                stroke="#B50000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                            <path
+                                d="M11.7825 11.3851L9.4575 9.99757C9.0525 9.75757 8.7225 9.18007 8.7225 8.70757V5.63257"
+                                stroke="#B50000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+
+                        <span>Open today:</span>
+                        <span class="font-bold text-text-color">10AM - 5PM</span>
+
+                    </p>
+                    <p class="flex justify-between ">
+                        <span class="flex gap-2">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M11.4417 2.92495L12.9083 5.85828C13.1083 6.26662 13.6417 6.65828 14.0917 6.73328L16.75 7.17495C18.45 7.45828 18.85 8.69162 17.625 9.90828L15.5583 11.975C15.2083 12.325 15.0167 13 15.125 13.4833L15.7167 16.0416C16.1833 18.0666 15.1083 18.85 13.3167 17.7916L10.825 16.3166C10.375 16.05 9.63333 16.05 9.175 16.3166L6.68333 17.7916C4.9 18.85 3.81667 18.0583 4.28333 16.0416L4.875 13.4833C4.98333 13 4.79167 12.325 4.44167 11.975L2.375 9.90828C1.15833 8.69162 1.55 7.45828 3.25 7.17495L5.90833 6.73328C6.35 6.65828 6.88333 6.26662 7.08333 5.85828L8.55 2.92495C9.35 1.33328 10.65 1.33328 11.4417 2.92495Z"
+                                    fill="#FFDE26" stroke="#FFDE26" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                            <span class="text-main-color font-semibold">4.8</span>
+                            <span>(100+)</span></span>
+                        <button class=" py-1 px-3 rounded-md bg-main-color text-white font-semibold ">View
+                            Detail</button>
+
+                    </p>
+                </div>
+
+
+            </div>
+            <div class="card w-[48%] h-50 flex gap-5 shadow-xl rounded-md overflow-hidden ">
+                <img class="h-full w-[30%] bg-cover" src="../img/museumArea3.png" alt="">
+                <div class="right-side  w-[70%]  p-3">
+                    <div class="flex  justify-between w-full">
+                        <div>
+                            <h3 class="text-lg my-2">National Museum</h3>
+                            <div class="w-10 h-0.5 rounded-2xl bg-main-color"></div>
+                        </div>
+                        <div class="w-9 h-9 rounded-full shadow-xl    bg-bg-body flex justify-center items-center">
+                            <svg class="" width="18" height="18" viewBox="0 0 21 21" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M10.5341 17.3705C10.2503 17.4707 9.78289 17.4707 9.49909 17.3705C7.0784 16.5441 1.66943 13.0967 1.66943 7.25372C1.66943 4.67444 3.74788 2.58765 6.31046 2.58765C7.82965 2.58765 9.17355 3.3222 10.0166 4.45741C10.8597 3.3222 12.2119 2.58765 13.7228 2.58765C16.2853 2.58765 18.3638 4.67444 18.3638 7.25372C18.3638 13.0967 12.9548 16.5441 10.5341 17.3705Z"
+                                    stroke="#B50000" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                    </div>
+                    <p class="flex gap-2 my-3">
+                        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M9 10.0726C10.2924 10.0726 11.34 9.02492 11.34 7.73258C11.34 6.44023 10.2924 5.39258 9 5.39258C7.70766 5.39258 6.66 6.44023 6.66 7.73258C6.66 9.02492 7.70766 10.0726 9 10.0726Z"
+                                stroke="#B50000" stroke-width="1.5" />
+                            <path
+                                d="M2.71527 6.3675C4.19277 -0.127498 13.8153 -0.119998 15.2853 6.375C16.1478 10.185 13.7778 13.41 11.7003 15.405C10.1928 16.86 7.80777 16.86 6.29277 15.405C4.22277 13.41 1.85277 10.1775 2.71527 6.3675Z"
+                                stroke="#B50000" stroke-width="1.5" />
+                        </svg>
+                        <span>Teuk Thlar, Phnom Penh</span>
+                        <span class="  ml-1 py-0.5 px-3 rounded-2xl bg-[#ffe8e6] text-main-color"> 2.5 km</span>
+
+                    </p>
+                    <p class="flex gap-2 my-3">
+                        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M16.5 9C16.5 13.14 13.14 16.5 9 16.5C4.86 16.5 1.5 13.14 1.5 9C1.5 4.86 4.86 1.5 9 1.5C13.14 1.5 16.5 4.86 16.5 9Z"
+                                stroke="#B50000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                            <path
+                                d="M11.7825 11.3851L9.4575 9.99757C9.0525 9.75757 8.7225 9.18007 8.7225 8.70757V5.63257"
+                                stroke="#B50000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+
+                        <span>Open today:</span>
+                        <span class="font-bold text-text-color">10AM - 5PM</span>
+
+                    </p>
+                    <p class="flex justify-between ">
+                        <span class="flex gap-2">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M11.4417 2.92495L12.9083 5.85828C13.1083 6.26662 13.6417 6.65828 14.0917 6.73328L16.75 7.17495C18.45 7.45828 18.85 8.69162 17.625 9.90828L15.5583 11.975C15.2083 12.325 15.0167 13 15.125 13.4833L15.7167 16.0416C16.1833 18.0666 15.1083 18.85 13.3167 17.7916L10.825 16.3166C10.375 16.05 9.63333 16.05 9.175 16.3166L6.68333 17.7916C4.9 18.85 3.81667 18.0583 4.28333 16.0416L4.875 13.4833C4.98333 13 4.79167 12.325 4.44167 11.975L2.375 9.90828C1.15833 8.69162 1.55 7.45828 3.25 7.17495L5.90833 6.73328C6.35 6.65828 6.88333 6.26662 7.08333 5.85828L8.55 2.92495C9.35 1.33328 10.65 1.33328 11.4417 2.92495Z"
+                                    fill="#FFDE26" stroke="#FFDE26" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                            <span class="text-main-color font-semibold">4.8</span>
+                            <span>(100+)</span></span>
+                        <button class=" py-1 px-3 rounded-md bg-main-color text-white font-semibold ">View
+                            Detail</button>
+
+                    </p>
+                </div>
+
+
+            </div>
+            <div class="card w-[48%] h-50 flex gap-5 shadow-xl rounded-md overflow-hidden ">
+                <img class="h-full w-[30%] bg-cover" src="../img/museumArea4.png" alt="">
+                <div class="right-side  w-[70%]  p-3">
+                    <div class="flex  justify-between w-full">
+                        <div>
+                            <h3 class="text-lg my-2">National Museum</h3>
+                            <div class="w-10 h-0.5 rounded-2xl bg-main-color"></div>
+                        </div>
+                        <div class="w-9 h-9 rounded-full shadow-xl    bg-bg-body flex justify-center items-center">
+                            <svg class="" width="18" height="18" viewBox="0 0 21 21" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M10.5341 17.3705C10.2503 17.4707 9.78289 17.4707 9.49909 17.3705C7.0784 16.5441 1.66943 13.0967 1.66943 7.25372C1.66943 4.67444 3.74788 2.58765 6.31046 2.58765C7.82965 2.58765 9.17355 3.3222 10.0166 4.45741C10.8597 3.3222 12.2119 2.58765 13.7228 2.58765C16.2853 2.58765 18.3638 4.67444 18.3638 7.25372C18.3638 13.0967 12.9548 16.5441 10.5341 17.3705Z"
+                                    stroke="#B50000" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                    </div>
+                    <p class="flex gap-2 my-3">
+                        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M9 10.0726C10.2924 10.0726 11.34 9.02492 11.34 7.73258C11.34 6.44023 10.2924 5.39258 9 5.39258C7.70766 5.39258 6.66 6.44023 6.66 7.73258C6.66 9.02492 7.70766 10.0726 9 10.0726Z"
+                                stroke="#B50000" stroke-width="1.5" />
+                            <path
+                                d="M2.71527 6.3675C4.19277 -0.127498 13.8153 -0.119998 15.2853 6.375C16.1478 10.185 13.7778 13.41 11.7003 15.405C10.1928 16.86 7.80777 16.86 6.29277 15.405C4.22277 13.41 1.85277 10.1775 2.71527 6.3675Z"
+                                stroke="#B50000" stroke-width="1.5" />
+                        </svg>
+                        <span>Teuk Thlar, Phnom Penh</span>
+                        <span class="  ml-1 py-0.5 px-3 rounded-2xl bg-[#ffe8e6] text-main-color"> 2.5 km</span>
+
+                    </p>
+                    <p class="flex gap-2 my-3">
+                        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M16.5 9C16.5 13.14 13.14 16.5 9 16.5C4.86 16.5 1.5 13.14 1.5 9C1.5 4.86 4.86 1.5 9 1.5C13.14 1.5 16.5 4.86 16.5 9Z"
+                                stroke="#B50000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                            <path
+                                d="M11.7825 11.3851L9.4575 9.99757C9.0525 9.75757 8.7225 9.18007 8.7225 8.70757V5.63257"
+                                stroke="#B50000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+
+                        <span>Open today:</span>
+                        <span class="font-bold text-text-color">10AM - 5PM</span>
+
+                    </p>
+                    <p class="flex justify-between ">
+                        <span class="flex gap-2">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M11.4417 2.92495L12.9083 5.85828C13.1083 6.26662 13.6417 6.65828 14.0917 6.73328L16.75 7.17495C18.45 7.45828 18.85 8.69162 17.625 9.90828L15.5583 11.975C15.2083 12.325 15.0167 13 15.125 13.4833L15.7167 16.0416C16.1833 18.0666 15.1083 18.85 13.3167 17.7916L10.825 16.3166C10.375 16.05 9.63333 16.05 9.175 16.3166L6.68333 17.7916C4.9 18.85 3.81667 18.0583 4.28333 16.0416L4.875 13.4833C4.98333 13 4.79167 12.325 4.44167 11.975L2.375 9.90828C1.15833 8.69162 1.55 7.45828 3.25 7.17495L5.90833 6.73328C6.35 6.65828 6.88333 6.26662 7.08333 5.85828L8.55 2.92495C9.35 1.33328 10.65 1.33328 11.4417 2.92495Z"
+                                    fill="#FFDE26" stroke="#FFDE26" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                            <span class="text-main-color font-semibold">4.8</span>
+                            <span>(100+)</span></span>
+                        <button class=" py-1 px-3 rounded-md bg-main-color text-white font-semibold ">View
+                            Detail</button>
+
+                    </p>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+    <section class="collection w-[93%] mx-auto ">
+        <h3 class="text-2xl text-text-color font-semibold text-center mb-15">Museum <span
+                class="text-main-color underline">Collection</span></h3>
+        <div class="content">
+            <div class="w-[71.5%] flex justify-between mb-2">
+                <p class="font-bold">Search for</p>
+                <p class="font-bold">category</p>
+            </div>
+            <div class="flex justify-between ">
+                <div class="flex gap-4">
+                    <input class="w-200 h-13  rounded-2xl  bg-gray-100 border-0 placeholder-gray-400 " type="text"
+                        name="" id="" placeholder="Search by title...">
+                    <button class=" bg-main-color text-white font-bold  rounded h-12 px-3 flex items-center mt-1  ">
+                        <svg width="20" height="20" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M8.625 15.75C12.56 15.75 15.75 12.56 15.75 8.625C15.75 4.68997 12.56 1.5 8.625 1.5C4.68997 1.5 1.5 4.68997 1.5 8.625C1.5 12.56 4.68997 15.75 8.625 15.75Z"
+                                stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M16.5 16.5L15 15" stroke="white" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+
+
+                    </button>
+                </div>
+                <div class="flex gap-5 items-center ">
+                    <div
+                        class="flex w-120 justify-between gap-10 border border-gray-500 rounded-2xl h-13 px-3  items-center">
+                        <p class="text-gray-500">All Category</p>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M16.6 7.45837L11.1667 12.8917C10.525 13.5334 9.47503 13.5334 8.83336 12.8917L3.40002 7.45837"
+                                stroke="#424851" stroke-width="1.25" stroke-miterlimit="10" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+
+                    </div>
+                </div>
+
+
+            </div>
+            <div class="showing w-full flex justify-between mt-10">
+                <p class="h-15 flex items-center">Showing 1 to 10 of 100 items</p>
+                <div class="flex gap-5 items-center">
+                    <span>Sort By : </span>
+                    <div class="flex gap-10 border border-gray-500 rounded-2xl h-13 px-5  items-center">
+                        <p>Lates</p>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M16.6 7.45837L11.1667 12.8917C10.525 13.5334 9.47503 13.5334 8.83336 12.8917L3.40002 7.45837"
+                                stroke="#424851" stroke-width="1.25" stroke-miterlimit="10" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <div class="card-container flex gap-[2%] my-5 flex-wrap ">
+            <div class="card w-[32%] h-auto shadow-2xl  rounded-md overflow-hidden mb-[2%]">
+                <img class="w-full h-[50%] bg-cover " src="../img/collection.png" alt="">
+                <div class="p-5">
+                    <h3 class="text-lg my-2">National Museum</h3>
+                    <div class="w-10 h-0.5 rounded-2xl bg-main-color "></div>
+                    <p class="text-[13px]  text-gray-500 my-3">The National Museum of Cambodia is located on Street 13
+                        in
+                        central
+                        Phnom
+                        Penh, next to
+                        the Royal Pala...
+                    </p>
+                    <p class="flex text-[13px] justify-between mb-5">
+                        <span>Painting</span>
+                        <svg width="144" height="20" viewBox="0 0 144 24" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M13.73 3.50989L15.49 7.02989C15.73 7.51989 16.37 7.98989 16.91 8.07989L20.1 8.60989C22.14 8.94989 22.62 10.4299 21.15 11.8899L18.67 14.3699C18.25 14.7899 18.02 15.5999 18.15 16.1799L18.86 19.2499C19.42 21.6799 18.13 22.6199 15.98 21.3499L12.99 19.5799C12.45 19.2599 11.56 19.2599 11.01 19.5799L8.02 21.3499C5.88 22.6199 4.58 21.6699 5.14 19.2499L5.85 16.1799C5.98 15.5999 5.75 14.7899 5.33 14.3699L2.85 11.8899C1.39 10.4299 1.86 8.94989 3.9 8.60989L7.09 8.07989C7.62 7.98989 8.26 7.51989 8.5 7.02989L10.26 3.50989C11.22 1.59989 12.78 1.59989 13.73 3.50989Z"
+                                fill="#FFDE26" stroke="#FFDE26" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path
+                                d="M43.73 3.50989L45.49 7.02989C45.73 7.51989 46.37 7.98989 46.91 8.07989L50.1 8.60989C52.14 8.94989 52.62 10.4299 51.15 11.8899L48.67 14.3699C48.25 14.7899 48.02 15.5999 48.15 16.1799L48.86 19.2499C49.42 21.6799 48.13 22.6199 45.98 21.3499L42.99 19.5799C42.45 19.2599 41.56 19.2599 41.01 19.5799L38.02 21.3499C35.88 22.6199 34.58 21.6699 35.14 19.2499L35.85 16.1799C35.98 15.5999 35.75 14.7899 35.33 14.3699L32.85 11.8899C31.39 10.4299 31.86 8.94989 33.9 8.60989L37.09 8.07989C37.62 7.98989 38.26 7.51989 38.5 7.02989L40.26 3.50989C41.22 1.59989 42.78 1.59989 43.73 3.50989Z"
+                                fill="#FFDE26" stroke="#FFDE26" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path
+                                d="M73.73 3.50989L75.49 7.02989C75.73 7.51989 76.37 7.98989 76.91 8.07989L80.1 8.60989C82.14 8.94989 82.62 10.4299 81.15 11.8899L78.67 14.3699C78.25 14.7899 78.02 15.5999 78.15 16.1799L78.86 19.2499C79.42 21.6799 78.13 22.6199 75.98 21.3499L72.99 19.5799C72.45 19.2599 71.56 19.2599 71.01 19.5799L68.02 21.3499C65.88 22.6199 64.58 21.6699 65.14 19.2499L65.85 16.1799C65.98 15.5999 65.75 14.7899 65.33 14.3699L62.85 11.8899C61.39 10.4299 61.86 8.94989 63.9 8.60989L67.09 8.07989C67.62 7.98989 68.26 7.51989 68.5 7.02989L70.26 3.50989C71.22 1.59989 72.78 1.59989 73.73 3.50989Z"
+                                fill="#FFDE26" stroke="#FFDE26" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path
+                                d="M103.73 3.50989L105.49 7.02989C105.73 7.51989 106.37 7.98989 106.91 8.07989L110.1 8.60989C112.14 8.94989 112.62 10.4299 111.15 11.8899L108.67 14.3699C108.25 14.7899 108.02 15.5999 108.15 16.1799L108.86 19.2499C109.42 21.6799 108.13 22.6199 105.98 21.3499L102.99 19.5799C102.45 19.2599 101.56 19.2599 101.01 19.5799L98.02 21.3499C95.88 22.6199 94.58 21.6699 95.14 19.2499L95.85 16.1799C95.98 15.5999 95.75 14.7899 95.33 14.3699L92.85 11.8899C91.39 10.4299 91.86 8.94989 93.9 8.60989L97.09 8.07989C97.62 7.98989 98.26 7.51989 98.5 7.02989L100.26 3.50989C101.22 1.59989 102.78 1.59989 103.73 3.50989Z"
+                                fill="#FFDE26" stroke="#FFDE26" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path
+                                d="M133.73 3.50989L135.49 7.02989C135.73 7.51989 136.37 7.98989 136.91 8.07989L140.1 8.60989C142.14 8.94989 142.62 10.4299 141.15 11.8899L138.67 14.3699C138.25 14.7899 138.02 15.5999 138.15 16.1799L138.86 19.2499C139.42 21.6799 138.13 22.6199 135.98 21.3499L132.99 19.5799C132.45 19.2599 131.56 19.2599 131.01 19.5799L128.02 21.3499C125.88 22.6199 124.58 21.6699 125.14 19.2499L125.85 16.1799C125.98 15.5999 125.75 14.7899 125.33 14.3699L122.85 11.8899C121.39 10.4299 121.86 8.94989 123.9 8.60989L127.09 8.07989C127.62 7.98989 128.26 7.51989 128.5 7.02989L130.26 3.50989C131.22 1.59989 132.78 1.59989 133.73 3.50989Z"
+                                fill="#FFDE26" stroke="#FFDE26" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+
+                    </p>
+                    <p class="text-end ">
+                        <button class=" border-0 rounded-md text-white bg-main-color  py-2 px-2">Read more</button>
+                    </p>
+
+                </div>
+
+
+            </div>
+            <div class="card w-[32%] h-auto shadow-2xl  rounded-md overflow-hidden mb-[2%]">
+                <img class="w-full h-[50%] bg-cover " src="../img/collection.png" alt="">
+                <div class="p-5">
+                    <h3 class="text-lg my-2">National Museum</h3>
+                    <div class="w-10 h-0.5 rounded-2xl bg-main-color "></div>
+                    <p class="text-[13px]  text-gray-500 my-3">The National Museum of Cambodia is located on Street 13
+                        in
+                        central
+                        Phnom
+                        Penh, next to
+                        the Royal Pala...
+                    </p>
+                    <p class="flex text-[13px] justify-between mb-5">
+                        <span>Painting</span>
+                        <svg width="144" height="20" viewBox="0 0 144 24" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M13.73 3.50989L15.49 7.02989C15.73 7.51989 16.37 7.98989 16.91 8.07989L20.1 8.60989C22.14 8.94989 22.62 10.4299 21.15 11.8899L18.67 14.3699C18.25 14.7899 18.02 15.5999 18.15 16.1799L18.86 19.2499C19.42 21.6799 18.13 22.6199 15.98 21.3499L12.99 19.5799C12.45 19.2599 11.56 19.2599 11.01 19.5799L8.02 21.3499C5.88 22.6199 4.58 21.6699 5.14 19.2499L5.85 16.1799C5.98 15.5999 5.75 14.7899 5.33 14.3699L2.85 11.8899C1.39 10.4299 1.86 8.94989 3.9 8.60989L7.09 8.07989C7.62 7.98989 8.26 7.51989 8.5 7.02989L10.26 3.50989C11.22 1.59989 12.78 1.59989 13.73 3.50989Z"
+                                fill="#FFDE26" stroke="#FFDE26" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path
+                                d="M43.73 3.50989L45.49 7.02989C45.73 7.51989 46.37 7.98989 46.91 8.07989L50.1 8.60989C52.14 8.94989 52.62 10.4299 51.15 11.8899L48.67 14.3699C48.25 14.7899 48.02 15.5999 48.15 16.1799L48.86 19.2499C49.42 21.6799 48.13 22.6199 45.98 21.3499L42.99 19.5799C42.45 19.2599 41.56 19.2599 41.01 19.5799L38.02 21.3499C35.88 22.6199 34.58 21.6699 35.14 19.2499L35.85 16.1799C35.98 15.5999 35.75 14.7899 35.33 14.3699L32.85 11.8899C31.39 10.4299 31.86 8.94989 33.9 8.60989L37.09 8.07989C37.62 7.98989 38.26 7.51989 38.5 7.02989L40.26 3.50989C41.22 1.59989 42.78 1.59989 43.73 3.50989Z"
+                                fill="#FFDE26" stroke="#FFDE26" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path
+                                d="M73.73 3.50989L75.49 7.02989C75.73 7.51989 76.37 7.98989 76.91 8.07989L80.1 8.60989C82.14 8.94989 82.62 10.4299 81.15 11.8899L78.67 14.3699C78.25 14.7899 78.02 15.5999 78.15 16.1799L78.86 19.2499C79.42 21.6799 78.13 22.6199 75.98 21.3499L72.99 19.5799C72.45 19.2599 71.56 19.2599 71.01 19.5799L68.02 21.3499C65.88 22.6199 64.58 21.6699 65.14 19.2499L65.85 16.1799C65.98 15.5999 65.75 14.7899 65.33 14.3699L62.85 11.8899C61.39 10.4299 61.86 8.94989 63.9 8.60989L67.09 8.07989C67.62 7.98989 68.26 7.51989 68.5 7.02989L70.26 3.50989C71.22 1.59989 72.78 1.59989 73.73 3.50989Z"
+                                fill="#FFDE26" stroke="#FFDE26" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path
+                                d="M103.73 3.50989L105.49 7.02989C105.73 7.51989 106.37 7.98989 106.91 8.07989L110.1 8.60989C112.14 8.94989 112.62 10.4299 111.15 11.8899L108.67 14.3699C108.25 14.7899 108.02 15.5999 108.15 16.1799L108.86 19.2499C109.42 21.6799 108.13 22.6199 105.98 21.3499L102.99 19.5799C102.45 19.2599 101.56 19.2599 101.01 19.5799L98.02 21.3499C95.88 22.6199 94.58 21.6699 95.14 19.2499L95.85 16.1799C95.98 15.5999 95.75 14.7899 95.33 14.3699L92.85 11.8899C91.39 10.4299 91.86 8.94989 93.9 8.60989L97.09 8.07989C97.62 7.98989 98.26 7.51989 98.5 7.02989L100.26 3.50989C101.22 1.59989 102.78 1.59989 103.73 3.50989Z"
+                                fill="#FFDE26" stroke="#FFDE26" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path
+                                d="M133.73 3.50989L135.49 7.02989C135.73 7.51989 136.37 7.98989 136.91 8.07989L140.1 8.60989C142.14 8.94989 142.62 10.4299 141.15 11.8899L138.67 14.3699C138.25 14.7899 138.02 15.5999 138.15 16.1799L138.86 19.2499C139.42 21.6799 138.13 22.6199 135.98 21.3499L132.99 19.5799C132.45 19.2599 131.56 19.2599 131.01 19.5799L128.02 21.3499C125.88 22.6199 124.58 21.6699 125.14 19.2499L125.85 16.1799C125.98 15.5999 125.75 14.7899 125.33 14.3699L122.85 11.8899C121.39 10.4299 121.86 8.94989 123.9 8.60989L127.09 8.07989C127.62 7.98989 128.26 7.51989 128.5 7.02989L130.26 3.50989C131.22 1.59989 132.78 1.59989 133.73 3.50989Z"
+                                fill="#FFDE26" stroke="#FFDE26" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+
+                    </p>
+                    <p class="text-end ">
+                        <button class=" border-0 rounded-md text-white bg-main-color  py-2 px-2">Read more</button>
+                    </p>
+
+                </div>
+
+
+            </div>
+            <div class="card w-[32%] h-auto shadow-2xl  rounded-md overflow-hidden mb-[2%]">
+                <img class="w-full h-[50%] bg-cover " src="../img/collection.png" alt="">
+                <div class="p-5">
+                    <h3 class="text-lg my-2">National Museum</h3>
+                    <div class="w-10 h-0.5 rounded-2xl bg-main-color "></div>
+                    <p class="text-[13px]  text-gray-500 my-3">The National Museum of Cambodia is located on Street 13
+                        in
+                        central
+                        Phnom
+                        Penh, next to
+                        the Royal Pala...
+                    </p>
+                    <p class="flex text-[13px] justify-between mb-5">
+                        <span>Painting</span>
+                        <svg width="144" height="20" viewBox="0 0 144 24" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M13.73 3.50989L15.49 7.02989C15.73 7.51989 16.37 7.98989 16.91 8.07989L20.1 8.60989C22.14 8.94989 22.62 10.4299 21.15 11.8899L18.67 14.3699C18.25 14.7899 18.02 15.5999 18.15 16.1799L18.86 19.2499C19.42 21.6799 18.13 22.6199 15.98 21.3499L12.99 19.5799C12.45 19.2599 11.56 19.2599 11.01 19.5799L8.02 21.3499C5.88 22.6199 4.58 21.6699 5.14 19.2499L5.85 16.1799C5.98 15.5999 5.75 14.7899 5.33 14.3699L2.85 11.8899C1.39 10.4299 1.86 8.94989 3.9 8.60989L7.09 8.07989C7.62 7.98989 8.26 7.51989 8.5 7.02989L10.26 3.50989C11.22 1.59989 12.78 1.59989 13.73 3.50989Z"
+                                fill="#FFDE26" stroke="#FFDE26" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path
+                                d="M43.73 3.50989L45.49 7.02989C45.73 7.51989 46.37 7.98989 46.91 8.07989L50.1 8.60989C52.14 8.94989 52.62 10.4299 51.15 11.8899L48.67 14.3699C48.25 14.7899 48.02 15.5999 48.15 16.1799L48.86 19.2499C49.42 21.6799 48.13 22.6199 45.98 21.3499L42.99 19.5799C42.45 19.2599 41.56 19.2599 41.01 19.5799L38.02 21.3499C35.88 22.6199 34.58 21.6699 35.14 19.2499L35.85 16.1799C35.98 15.5999 35.75 14.7899 35.33 14.3699L32.85 11.8899C31.39 10.4299 31.86 8.94989 33.9 8.60989L37.09 8.07989C37.62 7.98989 38.26 7.51989 38.5 7.02989L40.26 3.50989C41.22 1.59989 42.78 1.59989 43.73 3.50989Z"
+                                fill="#FFDE26" stroke="#FFDE26" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path
+                                d="M73.73 3.50989L75.49 7.02989C75.73 7.51989 76.37 7.98989 76.91 8.07989L80.1 8.60989C82.14 8.94989 82.62 10.4299 81.15 11.8899L78.67 14.3699C78.25 14.7899 78.02 15.5999 78.15 16.1799L78.86 19.2499C79.42 21.6799 78.13 22.6199 75.98 21.3499L72.99 19.5799C72.45 19.2599 71.56 19.2599 71.01 19.5799L68.02 21.3499C65.88 22.6199 64.58 21.6699 65.14 19.2499L65.85 16.1799C65.98 15.5999 65.75 14.7899 65.33 14.3699L62.85 11.8899C61.39 10.4299 61.86 8.94989 63.9 8.60989L67.09 8.07989C67.62 7.98989 68.26 7.51989 68.5 7.02989L70.26 3.50989C71.22 1.59989 72.78 1.59989 73.73 3.50989Z"
+                                fill="#FFDE26" stroke="#FFDE26" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path
+                                d="M103.73 3.50989L105.49 7.02989C105.73 7.51989 106.37 7.98989 106.91 8.07989L110.1 8.60989C112.14 8.94989 112.62 10.4299 111.15 11.8899L108.67 14.3699C108.25 14.7899 108.02 15.5999 108.15 16.1799L108.86 19.2499C109.42 21.6799 108.13 22.6199 105.98 21.3499L102.99 19.5799C102.45 19.2599 101.56 19.2599 101.01 19.5799L98.02 21.3499C95.88 22.6199 94.58 21.6699 95.14 19.2499L95.85 16.1799C95.98 15.5999 95.75 14.7899 95.33 14.3699L92.85 11.8899C91.39 10.4299 91.86 8.94989 93.9 8.60989L97.09 8.07989C97.62 7.98989 98.26 7.51989 98.5 7.02989L100.26 3.50989C101.22 1.59989 102.78 1.59989 103.73 3.50989Z"
+                                fill="#FFDE26" stroke="#FFDE26" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path
+                                d="M133.73 3.50989L135.49 7.02989C135.73 7.51989 136.37 7.98989 136.91 8.07989L140.1 8.60989C142.14 8.94989 142.62 10.4299 141.15 11.8899L138.67 14.3699C138.25 14.7899 138.02 15.5999 138.15 16.1799L138.86 19.2499C139.42 21.6799 138.13 22.6199 135.98 21.3499L132.99 19.5799C132.45 19.2599 131.56 19.2599 131.01 19.5799L128.02 21.3499C125.88 22.6199 124.58 21.6699 125.14 19.2499L125.85 16.1799C125.98 15.5999 125.75 14.7899 125.33 14.3699L122.85 11.8899C121.39 10.4299 121.86 8.94989 123.9 8.60989L127.09 8.07989C127.62 7.98989 128.26 7.51989 128.5 7.02989L130.26 3.50989C131.22 1.59989 132.78 1.59989 133.73 3.50989Z"
+                                fill="#FFDE26" stroke="#FFDE26" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+
+                    </p>
+                    <p class="text-end ">
+                        <button class=" border-0 rounded-md text-white bg-main-color  py-2 px-2">Read more</button>
+                    </p>
+
+                </div>
+
+
+            </div>
+            <div class="card w-[32%] h-auto shadow-2xl  rounded-md overflow-hidden">
+                <img class="w-full h-[50%] bg-cover " src="../img/collection.png" alt="">
+                <div class="p-5">
+                    <h3 class="text-lg my-2">National Museum</h3>
+                    <div class="w-10 h-0.5 rounded-2xl bg-main-color "></div>
+                    <p class="text-[13px]  text-gray-500 my-3">The National Museum of Cambodia is located on Street 13
+                        in
+                        central
+                        Phnom
+                        Penh, next to
+                        the Royal Pala...
+                    </p>
+                    <p class="flex text-[13px] justify-between mb-5">
+                        <span>Painting</span>
+                        <svg width="144" height="20" viewBox="0 0 144 24" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M13.73 3.50989L15.49 7.02989C15.73 7.51989 16.37 7.98989 16.91 8.07989L20.1 8.60989C22.14 8.94989 22.62 10.4299 21.15 11.8899L18.67 14.3699C18.25 14.7899 18.02 15.5999 18.15 16.1799L18.86 19.2499C19.42 21.6799 18.13 22.6199 15.98 21.3499L12.99 19.5799C12.45 19.2599 11.56 19.2599 11.01 19.5799L8.02 21.3499C5.88 22.6199 4.58 21.6699 5.14 19.2499L5.85 16.1799C5.98 15.5999 5.75 14.7899 5.33 14.3699L2.85 11.8899C1.39 10.4299 1.86 8.94989 3.9 8.60989L7.09 8.07989C7.62 7.98989 8.26 7.51989 8.5 7.02989L10.26 3.50989C11.22 1.59989 12.78 1.59989 13.73 3.50989Z"
+                                fill="#FFDE26" stroke="#FFDE26" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path
+                                d="M43.73 3.50989L45.49 7.02989C45.73 7.51989 46.37 7.98989 46.91 8.07989L50.1 8.60989C52.14 8.94989 52.62 10.4299 51.15 11.8899L48.67 14.3699C48.25 14.7899 48.02 15.5999 48.15 16.1799L48.86 19.2499C49.42 21.6799 48.13 22.6199 45.98 21.3499L42.99 19.5799C42.45 19.2599 41.56 19.2599 41.01 19.5799L38.02 21.3499C35.88 22.6199 34.58 21.6699 35.14 19.2499L35.85 16.1799C35.98 15.5999 35.75 14.7899 35.33 14.3699L32.85 11.8899C31.39 10.4299 31.86 8.94989 33.9 8.60989L37.09 8.07989C37.62 7.98989 38.26 7.51989 38.5 7.02989L40.26 3.50989C41.22 1.59989 42.78 1.59989 43.73 3.50989Z"
+                                fill="#FFDE26" stroke="#FFDE26" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path
+                                d="M73.73 3.50989L75.49 7.02989C75.73 7.51989 76.37 7.98989 76.91 8.07989L80.1 8.60989C82.14 8.94989 82.62 10.4299 81.15 11.8899L78.67 14.3699C78.25 14.7899 78.02 15.5999 78.15 16.1799L78.86 19.2499C79.42 21.6799 78.13 22.6199 75.98 21.3499L72.99 19.5799C72.45 19.2599 71.56 19.2599 71.01 19.5799L68.02 21.3499C65.88 22.6199 64.58 21.6699 65.14 19.2499L65.85 16.1799C65.98 15.5999 65.75 14.7899 65.33 14.3699L62.85 11.8899C61.39 10.4299 61.86 8.94989 63.9 8.60989L67.09 8.07989C67.62 7.98989 68.26 7.51989 68.5 7.02989L70.26 3.50989C71.22 1.59989 72.78 1.59989 73.73 3.50989Z"
+                                fill="#FFDE26" stroke="#FFDE26" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path
+                                d="M103.73 3.50989L105.49 7.02989C105.73 7.51989 106.37 7.98989 106.91 8.07989L110.1 8.60989C112.14 8.94989 112.62 10.4299 111.15 11.8899L108.67 14.3699C108.25 14.7899 108.02 15.5999 108.15 16.1799L108.86 19.2499C109.42 21.6799 108.13 22.6199 105.98 21.3499L102.99 19.5799C102.45 19.2599 101.56 19.2599 101.01 19.5799L98.02 21.3499C95.88 22.6199 94.58 21.6699 95.14 19.2499L95.85 16.1799C95.98 15.5999 95.75 14.7899 95.33 14.3699L92.85 11.8899C91.39 10.4299 91.86 8.94989 93.9 8.60989L97.09 8.07989C97.62 7.98989 98.26 7.51989 98.5 7.02989L100.26 3.50989C101.22 1.59989 102.78 1.59989 103.73 3.50989Z"
+                                fill="#FFDE26" stroke="#FFDE26" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path
+                                d="M133.73 3.50989L135.49 7.02989C135.73 7.51989 136.37 7.98989 136.91 8.07989L140.1 8.60989C142.14 8.94989 142.62 10.4299 141.15 11.8899L138.67 14.3699C138.25 14.7899 138.02 15.5999 138.15 16.1799L138.86 19.2499C139.42 21.6799 138.13 22.6199 135.98 21.3499L132.99 19.5799C132.45 19.2599 131.56 19.2599 131.01 19.5799L128.02 21.3499C125.88 22.6199 124.58 21.6699 125.14 19.2499L125.85 16.1799C125.98 15.5999 125.75 14.7899 125.33 14.3699L122.85 11.8899C121.39 10.4299 121.86 8.94989 123.9 8.60989L127.09 8.07989C127.62 7.98989 128.26 7.51989 128.5 7.02989L130.26 3.50989C131.22 1.59989 132.78 1.59989 133.73 3.50989Z"
+                                fill="#FFDE26" stroke="#FFDE26" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+
+                    </p>
+                    <p class="text-end ">
+                        <button class=" border-0 rounded-md text-white bg-main-color  py-2 px-2">Read more</button>
+                    </p>
+
+                </div>
+
+
+            </div>
+            <div class="card w-[32%] h-auto shadow-2xl  rounded-md overflow-hidden">
+                <img class="w-full h-[50%] bg-cover " src="../img/collection.png" alt="">
+                <div class="p-5">
+                    <h3 class="text-lg my-2">National Museum</h3>
+                    <div class="w-10 h-0.5 rounded-2xl bg-main-color "></div>
+                    <p class="text-[13px]  text-gray-500 my-3">The National Museum of Cambodia is located on Street 13
+                        in
+                        central
+                        Phnom
+                        Penh, next to
+                        the Royal Pala...
+                    </p>
+                    <p class="flex text-[13px] justify-between mb-5">
+                        <span>Painting</span>
+                        <svg width="144" height="20" viewBox="0 0 144 24" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M13.73 3.50989L15.49 7.02989C15.73 7.51989 16.37 7.98989 16.91 8.07989L20.1 8.60989C22.14 8.94989 22.62 10.4299 21.15 11.8899L18.67 14.3699C18.25 14.7899 18.02 15.5999 18.15 16.1799L18.86 19.2499C19.42 21.6799 18.13 22.6199 15.98 21.3499L12.99 19.5799C12.45 19.2599 11.56 19.2599 11.01 19.5799L8.02 21.3499C5.88 22.6199 4.58 21.6699 5.14 19.2499L5.85 16.1799C5.98 15.5999 5.75 14.7899 5.33 14.3699L2.85 11.8899C1.39 10.4299 1.86 8.94989 3.9 8.60989L7.09 8.07989C7.62 7.98989 8.26 7.51989 8.5 7.02989L10.26 3.50989C11.22 1.59989 12.78 1.59989 13.73 3.50989Z"
+                                fill="#FFDE26" stroke="#FFDE26" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path
+                                d="M43.73 3.50989L45.49 7.02989C45.73 7.51989 46.37 7.98989 46.91 8.07989L50.1 8.60989C52.14 8.94989 52.62 10.4299 51.15 11.8899L48.67 14.3699C48.25 14.7899 48.02 15.5999 48.15 16.1799L48.86 19.2499C49.42 21.6799 48.13 22.6199 45.98 21.3499L42.99 19.5799C42.45 19.2599 41.56 19.2599 41.01 19.5799L38.02 21.3499C35.88 22.6199 34.58 21.6699 35.14 19.2499L35.85 16.1799C35.98 15.5999 35.75 14.7899 35.33 14.3699L32.85 11.8899C31.39 10.4299 31.86 8.94989 33.9 8.60989L37.09 8.07989C37.62 7.98989 38.26 7.51989 38.5 7.02989L40.26 3.50989C41.22 1.59989 42.78 1.59989 43.73 3.50989Z"
+                                fill="#FFDE26" stroke="#FFDE26" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path
+                                d="M73.73 3.50989L75.49 7.02989C75.73 7.51989 76.37 7.98989 76.91 8.07989L80.1 8.60989C82.14 8.94989 82.62 10.4299 81.15 11.8899L78.67 14.3699C78.25 14.7899 78.02 15.5999 78.15 16.1799L78.86 19.2499C79.42 21.6799 78.13 22.6199 75.98 21.3499L72.99 19.5799C72.45 19.2599 71.56 19.2599 71.01 19.5799L68.02 21.3499C65.88 22.6199 64.58 21.6699 65.14 19.2499L65.85 16.1799C65.98 15.5999 65.75 14.7899 65.33 14.3699L62.85 11.8899C61.39 10.4299 61.86 8.94989 63.9 8.60989L67.09 8.07989C67.62 7.98989 68.26 7.51989 68.5 7.02989L70.26 3.50989C71.22 1.59989 72.78 1.59989 73.73 3.50989Z"
+                                fill="#FFDE26" stroke="#FFDE26" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path
+                                d="M103.73 3.50989L105.49 7.02989C105.73 7.51989 106.37 7.98989 106.91 8.07989L110.1 8.60989C112.14 8.94989 112.62 10.4299 111.15 11.8899L108.67 14.3699C108.25 14.7899 108.02 15.5999 108.15 16.1799L108.86 19.2499C109.42 21.6799 108.13 22.6199 105.98 21.3499L102.99 19.5799C102.45 19.2599 101.56 19.2599 101.01 19.5799L98.02 21.3499C95.88 22.6199 94.58 21.6699 95.14 19.2499L95.85 16.1799C95.98 15.5999 95.75 14.7899 95.33 14.3699L92.85 11.8899C91.39 10.4299 91.86 8.94989 93.9 8.60989L97.09 8.07989C97.62 7.98989 98.26 7.51989 98.5 7.02989L100.26 3.50989C101.22 1.59989 102.78 1.59989 103.73 3.50989Z"
+                                fill="#FFDE26" stroke="#FFDE26" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path
+                                d="M133.73 3.50989L135.49 7.02989C135.73 7.51989 136.37 7.98989 136.91 8.07989L140.1 8.60989C142.14 8.94989 142.62 10.4299 141.15 11.8899L138.67 14.3699C138.25 14.7899 138.02 15.5999 138.15 16.1799L138.86 19.2499C139.42 21.6799 138.13 22.6199 135.98 21.3499L132.99 19.5799C132.45 19.2599 131.56 19.2599 131.01 19.5799L128.02 21.3499C125.88 22.6199 124.58 21.6699 125.14 19.2499L125.85 16.1799C125.98 15.5999 125.75 14.7899 125.33 14.3699L122.85 11.8899C121.39 10.4299 121.86 8.94989 123.9 8.60989L127.09 8.07989C127.62 7.98989 128.26 7.51989 128.5 7.02989L130.26 3.50989C131.22 1.59989 132.78 1.59989 133.73 3.50989Z"
+                                fill="#FFDE26" stroke="#FFDE26" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+
+                    </p>
+                    <p class="text-end ">
+                        <button class=" border-0 rounded-md text-white bg-main-color  py-2 px-2">Read more</button>
+                    </p>
+
+                </div>
+
+
+            </div>
+            <div class="card w-[32%] h-auto shadow-2xl  rounded-md overflow-hidden">
+                <img class="w-full h-[50%] bg-cover " src="../img/collection.png" alt="">
+                <div class="p-5">
+                    <h3 class="text-lg my-2">National Museum</h3>
+                    <div class="w-10 h-0.5 rounded-2xl bg-main-color "></div>
+                    <p class="text-[13px]  text-gray-500 my-3">The National Museum of Cambodia is located on Street 13
+                        in
+                        central
+                        Phnom
+                        Penh, next to
+                        the Royal Pala...
+                    </p>
+                    <p class="flex text-[13px] justify-between mb-5">
+                        <span>Painting</span>
+                        <svg width="144" height="20" viewBox="0 0 144 24" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M13.73 3.50989L15.49 7.02989C15.73 7.51989 16.37 7.98989 16.91 8.07989L20.1 8.60989C22.14 8.94989 22.62 10.4299 21.15 11.8899L18.67 14.3699C18.25 14.7899 18.02 15.5999 18.15 16.1799L18.86 19.2499C19.42 21.6799 18.13 22.6199 15.98 21.3499L12.99 19.5799C12.45 19.2599 11.56 19.2599 11.01 19.5799L8.02 21.3499C5.88 22.6199 4.58 21.6699 5.14 19.2499L5.85 16.1799C5.98 15.5999 5.75 14.7899 5.33 14.3699L2.85 11.8899C1.39 10.4299 1.86 8.94989 3.9 8.60989L7.09 8.07989C7.62 7.98989 8.26 7.51989 8.5 7.02989L10.26 3.50989C11.22 1.59989 12.78 1.59989 13.73 3.50989Z"
+                                fill="#FFDE26" stroke="#FFDE26" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path
+                                d="M43.73 3.50989L45.49 7.02989C45.73 7.51989 46.37 7.98989 46.91 8.07989L50.1 8.60989C52.14 8.94989 52.62 10.4299 51.15 11.8899L48.67 14.3699C48.25 14.7899 48.02 15.5999 48.15 16.1799L48.86 19.2499C49.42 21.6799 48.13 22.6199 45.98 21.3499L42.99 19.5799C42.45 19.2599 41.56 19.2599 41.01 19.5799L38.02 21.3499C35.88 22.6199 34.58 21.6699 35.14 19.2499L35.85 16.1799C35.98 15.5999 35.75 14.7899 35.33 14.3699L32.85 11.8899C31.39 10.4299 31.86 8.94989 33.9 8.60989L37.09 8.07989C37.62 7.98989 38.26 7.51989 38.5 7.02989L40.26 3.50989C41.22 1.59989 42.78 1.59989 43.73 3.50989Z"
+                                fill="#FFDE26" stroke="#FFDE26" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path
+                                d="M73.73 3.50989L75.49 7.02989C75.73 7.51989 76.37 7.98989 76.91 8.07989L80.1 8.60989C82.14 8.94989 82.62 10.4299 81.15 11.8899L78.67 14.3699C78.25 14.7899 78.02 15.5999 78.15 16.1799L78.86 19.2499C79.42 21.6799 78.13 22.6199 75.98 21.3499L72.99 19.5799C72.45 19.2599 71.56 19.2599 71.01 19.5799L68.02 21.3499C65.88 22.6199 64.58 21.6699 65.14 19.2499L65.85 16.1799C65.98 15.5999 65.75 14.7899 65.33 14.3699L62.85 11.8899C61.39 10.4299 61.86 8.94989 63.9 8.60989L67.09 8.07989C67.62 7.98989 68.26 7.51989 68.5 7.02989L70.26 3.50989C71.22 1.59989 72.78 1.59989 73.73 3.50989Z"
+                                fill="#FFDE26" stroke="#FFDE26" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path
+                                d="M103.73 3.50989L105.49 7.02989C105.73 7.51989 106.37 7.98989 106.91 8.07989L110.1 8.60989C112.14 8.94989 112.62 10.4299 111.15 11.8899L108.67 14.3699C108.25 14.7899 108.02 15.5999 108.15 16.1799L108.86 19.2499C109.42 21.6799 108.13 22.6199 105.98 21.3499L102.99 19.5799C102.45 19.2599 101.56 19.2599 101.01 19.5799L98.02 21.3499C95.88 22.6199 94.58 21.6699 95.14 19.2499L95.85 16.1799C95.98 15.5999 95.75 14.7899 95.33 14.3699L92.85 11.8899C91.39 10.4299 91.86 8.94989 93.9 8.60989L97.09 8.07989C97.62 7.98989 98.26 7.51989 98.5 7.02989L100.26 3.50989C101.22 1.59989 102.78 1.59989 103.73 3.50989Z"
+                                fill="#FFDE26" stroke="#FFDE26" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path
+                                d="M133.73 3.50989L135.49 7.02989C135.73 7.51989 136.37 7.98989 136.91 8.07989L140.1 8.60989C142.14 8.94989 142.62 10.4299 141.15 11.8899L138.67 14.3699C138.25 14.7899 138.02 15.5999 138.15 16.1799L138.86 19.2499C139.42 21.6799 138.13 22.6199 135.98 21.3499L132.99 19.5799C132.45 19.2599 131.56 19.2599 131.01 19.5799L128.02 21.3499C125.88 22.6199 124.58 21.6699 125.14 19.2499L125.85 16.1799C125.98 15.5999 125.75 14.7899 125.33 14.3699L122.85 11.8899C121.39 10.4299 121.86 8.94989 123.9 8.60989L127.09 8.07989C127.62 7.98989 128.26 7.51989 128.5 7.02989L130.26 3.50989C131.22 1.59989 132.78 1.59989 133.73 3.50989Z"
+                                fill="#FFDE26" stroke="#FFDE26" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+
+                    </p>
+                    <p class="text-end ">
+                        <button class=" border-0 rounded-md text-white bg-main-color  py-2 px-2">Read more</button>
+                    </p>
+
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+    <section class="previous flex w-[93%] mx-auto  my-10 ">
+        <div class="w-full flex justify-center items-center gap-2 ">
+            <p class="font-semibold text-gray-400">Previous</p>
+            <div class="box w-10 h-10 bg-main-color rounded-xl flex items-center justify-center text-white"> 1</div>
+            <div class="box w-10 h-10 bg-gray-200 rounded-xl flex items-center justify-center "> 2</div>
+            <div class="box w-10 h-10 bg-gray-200 rounded-xl flex items-center justify-center "> 3</div>
+            <div class="box w-10 h-10 bg-gray-200 rounded-xl flex items-center justify-center "> ...</div>
+            <div class="box w-10 h-10 bg-gray-200 rounded-xl flex items-center justify-center"> 10</div>
+
+        </div>
+    </section>
+
+
+<footer class="w-full h-90 mt-10">
+        <div class="top-side  w-[93%] h-full mx-auto  py-8 flex mb-15">
+            <div class="logo-side w-[25%]">
+                <img width="80px" height="70px" src="../img/monty.png" alt="">
+                <p class="text-text-color opacity-[0.7] mt-3">Solid Stone, Eternal Memory</p>
+                <div class="flex gap-2 text-text-color my-3">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M14 9.3V12.2H16.6C16.8 12.2 16.9 12.4 16.9 12.6L16.5 14.5C16.5 14.6 16.3 14.7 16.2 14.7H14V22H11V14.8H9.3C9.1 14.8 9 14.7 9 14.5V12.6C9 12.4 9.1 12.3 9.3 12.3H11V9C11 7.3 12.3 6 14 6H16.7C16.9 6 17 6.1 17 6.3V8.7C17 8.9 16.9 9 16.7 9H14.3C14.1 9 14 9.1 14 9.3Z"
+                            stroke="#2e2e2e" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" />
+                        <path d="M15 22H9C4 22 2 20 2 15V9C2 4 4 2 9 2H15C20 2 22 4 22 9V15C22 20 20 22 15 22Z"
+                            stroke="#2e2e2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M2 8.5C2 5 4 3.5 7 3.5H17C20 3.5 22 5 22 8.5V15.5C22 19 20 20.5 17 20.5H7"
+                            stroke="#2e2e2e" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <path d="M17 9L13.87 11.5C12.84 12.32 11.15 12.32 10.12 11.5L7 9" stroke="#2e2e2e"
+                            stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" />
+                        <path d="M2 16.5H8" stroke="#2e2e2e" stroke-width="1.5" stroke-miterlimit="10"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                        <path d="M2 12.5H5" stroke="#2e2e2e" stroke-width="1.5" stroke-miterlimit="10"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </div>
+            </div>
+            <div class="explor-side w-[17%] ">
+                <h3 class="font-semibold text-2xl text-text-color opacity-[0.8]">Explore</h3>
+                <ul class="my-3 text-text-color opacity-[0.7]">
+                    <li class="my-2"><a href="">Homepage</a></li>
+                    <li><a href="">Events</a></li>
+                    <li class="my-2"><a href="">Museum</a></li>
+                    <li><a href="">About Us </a></li>
+                </ul>
+            </div>
+            <div class="address-side w-[40%]">
+                <h3 class="font-semibold text-2xl text-text-color opacity-[0.8]">Address</h3>
+                <ul class="my-3 text-text-color opacity-[0.7]">
+                    <li><a href="">#12, St 323, Sangkat Boeung Kak II, Khan Toul Kork, <br>Phnom Penh,Cambodia.</a></li>
+                </ul>
+                <h3 class="font-semibold text-2xl text-text-color opacity-[0.8]">Contact</h3>
+                <div class="mail flex gap-2 text-text-color opacity-[0.7] my-2">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M2 8.5C2 5 4 3.5 7 3.5H17C20 3.5 22 5 22 8.5V15.5C22 19 20 20.5 17 20.5H7"
+                            stroke="#2e2e2e" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <path d="M17 9L13.87 11.5C12.84 12.32 11.15 12.32 10.12 11.5L7 9" stroke="#2e2e2e"
+                            stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" />
+                        <path d="M2 16.5H8" stroke="#2e2e2e" stroke-width="1.5" stroke-miterlimit="10"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                        <path d="M2 12.5H5" stroke="#2e2e2e" stroke-width="1.5" stroke-miterlimit="10"
+                            stroke-linecap="round" stroke-linejoin="round" />
+
+                    </svg>
+                    Sela Monti12@gmail.com
+
+                </div>
+
+            </div>
+            <div class="sponser-side w-[20%]">
+                <h3 class="font-semibold text-2xl text-text-color opacity-[0.8]">Sponser</h3>
+                <div class="bank w-full flex  justify-between my-5">
+                    <img src="../img/kb.png" alt="" class="w-[40%]">
+                    <img src="../img/webcash.png" class="w-[40%]"> <br>
+                </div>
+                <img class="w-10" src="../img/PTC.png" alt="">
+
+            </div>
+        </div>
+        <div class="btt w-full">
+            <img src="../img/city.png" alt="">
+        </div>
+        <div class="red-footer w-full p-7 bg-main-color text-bg-body flex justify-center items-center">
+            <p>© 2025 Korea Software HRD Center | All Rights Reserved</p>
+        </div>
+
+    </footer>
+</body>
+
+</html>

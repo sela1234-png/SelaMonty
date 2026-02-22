@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Detail Page</title>
+    <link rel="stylesheet" href="../src/output.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+</head>
+
+
+<body class="bg-bg-body font-poppins">
+    <header class="sticky top-0 z-30">
+        <div class="top-nav container-fluid  w-full h-10 flex items-center  justify-between p-7  bg-main-color ">
+            <div class="left-side  flex gap-3  ml-10 ">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M14 9.3V12.2H16.6C16.8 12.2 16.9 12.4 16.9 12.6L16.5 14.5C16.5 14.6 16.3 14.7 16.2 14.7H14V22H11V14.8H9.3C9.1 14.8 9 14.7 9 14.5V12.6C9 12.4 9.1 12.3 9.3 12.3H11V9C11 7.3 12.3 6 14 6H16.7C16.9 6 17 6.1 17 6.3V8.7C17 8.9 16.9 9 16.7 9H14.3C14.1 9 14 9.1 14 9.3Z"
+                        stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" />
+                    <path d="M15 22H9C4 22 2 20 2 15V9C2 4 4 2 9 2H15C20 2 22 4 22 9V15C22 20 20 22 15 22Z"
+                        stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M2 8.5C2 5 4 3.5 7 3.5H17C20 3.5 22 5 22 8.5V15.5C22 19 20 20.5 17 20.5H7" stroke="white"
+                        stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M17 9L13.87 11.5C12.84 12.32 11.15 12.32 10.12 11.5L7 9" stroke="white" stroke-width="1.5"
+                        stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M2 16.5H8" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    <path d="M2 12.5H5" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+            </div>
+            <div class="right-side  mr-10 text-white flex gap-3  ">
+                <p>English (UK)</p>
+                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                </svg>
+            </div>
+
+        </div>
+        <div class="nav-bar-menu  w-full  h-25 bg-bg-body  flex   items-center justify-between p-5 ">
+            <div class="logo w-[30%] ml-10  ">
+                <img width="80px" height="70px" src="../img/monty.png" alt="">
+            </div>
+            <div class="search-bar w-[20%] mr-10">
+
+                <form class="max-w-full ">
+                    <label for="search" class="block mb-2.5 text-sm font-medium text-heading sr-only ">What are you
+                        looking for?</label>
+                    <div class="relative">
+                        <div class="absolute inset-y-0 start-0 flex items-center ps-3 pointer-events-none">
+
+                        </div>
+                        <input type="search" id="search"
+                            class="block w-full p-3 ps-9 bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base  placeholder:text-body"
+                            placeholder="What are you looking for?" required />
+                        <button type="button"
+                            class=" btn-explore    absolute end-1.5 bottom-1.5 text-white bg-main-color box-border border border-transparent  leading-5 rounded text-xs px-2 py-1.5 ">
+                            <svg width="18" height="18" viewBox="0 0 18 18" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M8.625 15.75C12.56 15.75 15.75 12.56 15.75 8.625C15.75 4.68997 12.56 1.5 8.625 1.5C4.68997 1.5 1.5 4.68997 1.5 8.625C1.5 12.56 4.68997 15.75 8.625 15.75Z"
+                                    stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M16.5 16.5L15 15" stroke="white" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+
+                        </button>
+                    </div>
+                </form>
+            </div>
+            <div class="w-[35%]  h-full flex  items-center justify-center">
+                <ul class="flex gap-10">
+                    <li><a href="../index.html">Explore</a></li>
+                    <li><a href="../html/Museum.html">Museum</a></li>
+                    <li><a href="./eventDetail.html" class="text-main-color">Events</a></li>
+                    <li><a href="">About us</a></li>
+                    <li><a href="" class=" uppercase">faq</a></li>
+                </ul>
+            </div>
+            <div class="profile w-[20%]  mx-auto my-2.5 flex justify-end gap-3 mr-10 ">
+                <div class="relative h-10 flex items-center">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 6.44V9.77" stroke="#3A3A3A" stroke-width="1.5" stroke-miterlimit="10"
+                            stroke-linecap="round" />
+                        <path d="M12 6.44V9.77" stroke="black" stroke-opacity="0.2" stroke-width="1.5"
+                            stroke-miterlimit="10" stroke-linecap="round" />
+                        <path
+                            d="M12.02 2C8.33999 2 5.35999 4.98 5.35999 8.66V10.76C5.35999 11.44 5.07999 12.46 4.72999 13.04L3.45999 15.16C2.67999 16.47 3.21999 17.93 4.65999 18.41C9.43999 20 14.61 20 19.39 18.41C20.74 17.96 21.32 16.38 20.59 15.16L19.32 13.04C18.97 12.46 18.69 11.43 18.69 10.76V8.66C18.68 5 15.68 2 12.02 2Z"
+                            stroke="#3A3A3A" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" />
+                        <path
+                            d="M12.02 2C8.33999 2 5.35999 4.98 5.35999 8.66V10.76C5.35999 11.44 5.07999 12.46 4.72999 13.04L3.45999 15.16C2.67999 16.47 3.21999 17.93 4.65999 18.41C9.43999 20 14.61 20 19.39 18.41C20.74 17.96 21.32 16.38 20.59 15.16L19.32 13.04C18.97 12.46 18.69 11.43 18.69 10.76V8.66C18.68 5 15.68 2 12.02 2Z"
+                            stroke="black" stroke-opacity="0.2" stroke-width="1.5" stroke-miterlimit="10"
+                            stroke-linecap="round" />
+                        <path
+                            d="M15.33 18.82C15.33 20.65 13.83 22.15 12 22.15C11.09 22.15 10.25 21.77 9.65001 21.17C9.05001 20.57 8.67001 19.73 8.67001 18.82"
+                            stroke="#3A3A3A" stroke-width="1.5" stroke-miterlimit="10" />
+                        <path
+                            d="M15.33 18.82C15.33 20.65 13.83 22.15 12 22.15C11.09 22.15 10.25 21.77 9.65001 21.17C9.05001 20.57 8.67001 19.73 8.67001 18.82"
+                            stroke="black" stroke-opacity="0.2" stroke-width="1.5" stroke-miterlimit="10" />
+                    </svg>
+                    <div
+                        class="noti absolute top-2 -right-2 text-[8px] text-bg-body w-5 bg-main-color py-[2px]rounded-2xl flex justify-center rounded-2xl">
+                        99+
+                    </div>
+                </div>
+
+                <div class="profile-img w-30 h-8 flex justify-center items-center gap-2">
+                    <img class="w-8" src="../img/profile.png" alt="">
+                    <p>Sela Pat</p>
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </header>
+    <main class="conatiner w-full h-full  ">
+        <section class="big-content w-[93%] mx-auto  h-auto p-10 flex">
+            <section class="left-side w-[60%] h-full  ">
+                <h3 class="text-text-color font-semibold  text-3xl">International Museum Day</h3>
+                <p class="text-text-color mb-3">Managed by <span class="text-main-color">Sela</span></p>
+                <div class="big-img w-full  h-136  ">
+                    <img class="rounded-2xl" src="../img/sculpter.png" alt="">
+                </div>
+                <div class="picture-container w-full h-30  flex gap-[2%]  ">
+
+                    <div class="item w-[20%] h-full ">
+                        <img class="w-full h-full" src="../img/picture-1.png" alt="">
+                    </div>
+                    <div class="item w-[20%] h-full ">
+                        <img class="w-full h-full" src="../img/picture-2.png" alt="">
+                    </div>
+                    <div class="item w-[20%] h-full ">
+                        <img class="w-full h-full" src="../img/picture-3.png" alt="">
+                    </div>
+                    <div class="item w-[20%] h-full">
+                        <img class="w-full h-full" src="../img/picture-4.png" alt="">
+                    </div>
+                    <div class="item w-[20%] h-full">
+                        <img class="w-full h-full" src="../img/picture-5.png" alt="">
+                    </div>
+                </div>
+                <h3 class="text-text-color font-semibold  text-[22px] mt-8">A Global Celebration of Museums and
+                    Their
+                    Impact
+                </h3>
+                <p class="text-[14px] text-text-color opacity-[0.7] text-justify mt-5">
+                    International Museum Day (IMD) is an annual event held on May 18 , organized by the
+                    International
+                    Council of Museums (ICOM) in cooperation with UNESCO. This special day unites museums, cultural
+                    institutions, and communities around the world to highlight the essential role that museums play
+                    in
+                    preserving heritage, promoting education, fostering intercultural dialogue, and driving
+                    sustainable
+                    development. <br>
+                    Each year, International Museum Day revolves around a central theme that reflects current global
+                    challenges or opportunities in the museum sector. Recent themes have included “Museums for
+                    Equality:
+                    Diversity and Inclusion” , “The Future of Tradition” , and “Museums as Cultural Hubs” . These
+                    themes
+                    encourage museums to rethink their roles in society — not just as places of preservation, but as
+                    dynamic spaces for learning, innovation, and social change. <br>
+                    On this day, museums across the globe open their doors to the public with free entry , special
+                    exhibitions , guided tours , workshops , and lectures . It’s also a time when institutions
+                    showcase
+                    how they contribute to issues like climate action, digital transformation, and community
+                    engagement.
+                    Whether it's a local history museum, a science center, or a major art gallery, IMD encourages
+                    people
+                    of all ages to explore and appreciate the richness of human creativity and natural heritage.
+                    By celebrating International Museum Day, we recognize museums as keepers of memory , educators
+                    of
+                    the public , and bridges between cultures — ensuring that the past continues to inspire the
+                    future.
+                </p>
+                <section class="registration-container w-full h-40 my-8 ">
+                    <div class="card w-full h-60 mx-auto border-l-10 border-main-color p-5 shadow-lg  rounded-r">
+                        <div class="top  w-full h-[50%]  flex mx-auto ">
+                            <div
+                                class="item   gap-2 w-[40%]  h-15 border-r border-gray-400 items-center text-text-color p-2 ">
+                                <div class="gap-2  ">
+                                    <div class="flex gap-2 items-center">
+                                        <svg width="18" height="18" viewBox="0 0 18 18" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M6 1.5V3.75" stroke="#4B4B4B" stroke-width="1.5"
+                                                stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" />
+                                            <path d="M12 1.5V3.75" stroke="#4B4B4B" stroke-width="1.5"
+                                                stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" />
+                                            <path d="M2.625 6.81738H15.375" stroke="#4B4B4B" stroke-width="1.5"
+                                                stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" />
+                                            <path
+                                                d="M15.75 6.375V12.75C15.75 15 14.625 16.5 12 16.5H6C3.375 16.5 2.25 15 2.25 12.75V6.375C2.25 4.125 3.375 2.625 6 2.625H12C14.625 2.625 15.75 4.125 15.75 6.375Z"
+                                                stroke="#4B4B4B" stroke-width="1.5" stroke-miterlimit="10"
+                                                stroke-linecap="round" stroke-linejoin="round" />
+                                            <path d="M11.771 10.2749H11.7778" stroke="#4B4B4B" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round" />
+                                            <path d="M11.771 12.5249H11.7778" stroke="#4B4B4B" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round" />
+                                            <path d="M8.99661 10.2749H9.00335" stroke="#4B4B4B" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round" />
+                                            <path d="M8.99661 12.5249H9.00335" stroke="#4B4B4B" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round" />
+                                            <path d="M6.22073 10.2749H6.22747" stroke="#4B4B4B" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round" />
+                                            <path d="M6.22073 12.5249H6.22747" stroke="#4B4B4B" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round" />
+                                        </svg>
+                                        <p>START DATE</p>
+                                    </div>
+                                </div>
+                                <div class="date flex gap-2 mt-1 items-center">
+                                    <span class="text-main-color">10</span>
+                                    <p class="font-semibold text-black">August 2025</p>
+                                </div>
+
+
+                            </div>
+                            <div
+                                class="item   gap-2 w-[40%]  h-15 border-r border-gray-400 items-center text-text-color p-2 ">
+                                <div class="gap-2  ">
+                                    <div class="flex gap-2 items-center">
+                                        <svg width="18" height="18" viewBox="0 0 18 18" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M6 1.5V3.75" stroke="#4B4B4B" stroke-width="1.5"
+                                                stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" />
+                                            <path d="M12 1.5V3.75" stroke="#4B4B4B" stroke-width="1.5"
+                                                stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" />
+                                            <path d="M2.625 6.81738H15.375" stroke="#4B4B4B" stroke-width="1.5"
+                                                stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" />
+                                            <path
+                                                d="M15.75 6.375V12.75C15.75 15 14.625 16.5 12 16.5H6C3.375 16.5 2.25 15 2.25 12.75V6.375C2.25 4.125 3.375 2.625 6 2.625H12C14.625 2.625 15.75 4.125 15.75 6.375Z"
+                                                stroke="#4B4B4B" stroke-width="1.5" stroke-miterlimit="10"
+                                                stroke-linecap="round" stroke-linejoin="round" />
+                                            <path d="M11.771 10.2749H11.7778" stroke="#4B4B4B" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round" />
+                                            <path d="M11.771 12.5249H11.7778" stroke="#4B4B4B" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round" />
+                                            <path d="M8.99661 10.2749H9.00335" stroke="#4B4B4B" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round" />
+                                            <path d="M8.99661 12.5249H9.00335" stroke="#4B4B4B" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round" />
+                                            <path d="M6.22073 10.2749H6.22747" stroke="#4B4B4B" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round" />
+                                            <path d="M6.22073 12.5249H6.22747" stroke="#4B4B4B" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round" />
+                                        </svg>
+                                        <p>START DATE</p>
+                                    </div>
+                                </div>
+                                <div class="date flex gap-2 mt-1 items-center">
+                                    <span class="text-main-color">15</span>
+                                    <p class="font-semibold text-black">August 2025</p>
+                                </div>
+
+
+                            </div>
+                            <div class="item   gap-2 w-[35%]  h-15  border-gray-400 items-center p-2 text-text-color ">
+                                <div class="gap-2  ">
+                                    <div class="flex gap-2 items-center    ">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round"
+                                            class="lucide lucide-map-pin-icon lucide-map-pin">
+                                            <path
+                                                d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+                                            <circle cx="12" cy="10" r="3" />
+                                        </svg>
+
+                                        <p class="uppercase">Location</p>
+                                    </div>
+                                </div>
+                                <div class="date flex gap-2 mt-1 items-center">
+                                    <p class="font-semibold  text-main-color">Museum of Art</p>
+                                </div>
+
+
+                            </div>
+
+                        </div>
+                        <hr class="w-full border-gray-300 border">
+                        <div class="btt flex justify-between w-full h-30 items-center">
+                            <div class="register flex gap-2  h-6 items-center mt-2 bg-[#d2ffd2] px-4 py-4 rounded-2xl">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M8.00004 14.6666C11.6667 14.6666 14.6667 11.6666 14.6667 7.99992C14.6667 4.33325 11.6667 1.33325 8.00004 1.33325C4.33337 1.33325 1.33337 4.33325 1.33337 7.99992C1.33337 11.6666 4.33337 14.6666 8.00004 14.6666Z"
+                                        stroke="#007D00" stroke-width="1.5" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                    <path d="M5.16663 7.99995L7.05329 9.88661L10.8333 6.11328" stroke="#007D00"
+                                        stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                                <span class="font-semibold text-[#007d00]">
+                                    Registration Open
+                                </span>
+                            </div>
+                            <div class="mr-2 h-6 flex items-center">
+                                <button type="button"
+                                    class="inline-flex items-center   text-bg-body bg-main-color    border-2  font-medium  rounded-base text-sm px-5 py-2 ">
+                                    Visit us
+                                    <svg class="w-5 h-5 ms-1.5 -me-0.5" aria-hidden="true"
+                                        xmlns="http://www.w3.org/2000/svg" width="40" height="50" fill="none"
+                                        viewBox="0 0 24 24">
+                                        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                            stroke-width="2" d="M19 12H5m14 0-4 4m4-4-4-4" />
+                                    </svg>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section class="accessibility-note mt-35 h-80 w-full  ">
+                    <div class="w-full  h-fit p-2 my-4 flex items-center gap-2">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2C6.5 2 2 6.5 2 12C2 17.5 6.5 22 12 22Z"
+                                stroke="#B50000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M12 8V13" stroke="#B50000" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path d="M11.9945 16H12.0035" stroke="#B50000" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                        <h3 class="text-[22px] text-text-color font-semibold">Accessibility Note</h3>
+                    </div>
+                    <div class="text-[15px] text-text-color opacity-[0.7] text-justify mt-5">
+                        <p>♿ Wheelchair Access</p>
+                        <P class="mb-5">All entrances, galleries, elevators, and restrooms are wheelchair accessible.
+                            Ramps
+                            and
+                            wide
+                            doorways ensure smooth navigation throughout the museum</P>
+                        <p>🦻 Hearing Assistance</p>
+                        <p>We offer assistive listening devices at the front desk. Sign language interpreters can be
+                            arranged with advance notice for tours and programs</p>
+                        <p class="mt-5">👀 Visual Accessibility</p>
+                        <p>Large-print guides, Braille materials, and audio descriptions are available upon
+                            request.
+                            Exhibits include high-contrast signage and adjustable lighting.</p>
+                    </div>
+                </section>
+            </section>
+            <section class="right-side w-[40%] h-400   p-10">
+                <div class="popular-event w-full  flex justify-between">
+                    <h3 class="font-semibold text-text-color">Popular Events </h3>
+                    <p class="text-main-color underline"><a href=""> View All</a></p>
+                </div>
+                <div
+                    class="card w-full h-35  border-r-main-color border-r-8   border rounded-[10px] my-5 p-3 flex gap-5 ">
+                    <img class="w-fit h-full" src="../img/night.png" alt="">
+                    <div class="text-text-color opacity-[0.7]  text-justify">
+                        <h3 class="font-bold text-black">Long Night of Museums</h3>
+                        <p class="mb-5">A single night where dozens (or hundreds) of museums open</p>
+                        <span class=" py-1 px-2 bg-[#d2ffd2] rounded-2xl font-semibold text-[#007d00] ">Ongoing</span>
+
+                    </div>
+                </div>
+                <div
+                    class="card w-full h-35  border-r-main-color border-r-8   border rounded-[10px] my-5 p-3 flex gap-5">
+                    <img class="w-fit h-full" src="../img/night2.png" alt="">
+                    <div class="text-text-color opacity-[0.7]  text-justify">
+                        <h3 class="font-bold text-black">Long Night of Museums</h3>
+                        <p class="mb-5">A single night where dozens (or hundreds) of museums open</p>
+                        <span class=" py-1 px-2 bg-[#d2ffd2] rounded-2xl font-semibold text-[#007d00] ">Ongoing</span>
+
+
+                    </div>
+                </div>
+
+                <div
+                    class="card w-full h-35  border-r-main-color border-r-8   border rounded-[10px] my-5 p-3 flex gap-5">
+                    <img class="w-fit h-full" src="../img/night3.png" alt="">
+                    <div class="text-text-color opacity-[0.7]  text-justify">
+                        <h3 class="font-bold text-black">Long Night of Museums</h3>
+                        <p class="mb-5">A single night where dozens (or hundreds) of museums open</p>
+                        <span class=" py-1 px-2 bg-[#d2ffd2] rounded-2xl font-semibold text-[#007d00] ">Ongoing</span>
+
+
+                    </div>
+                </div>
+                <div
+                    class="card w-full h-35  border-r-main-color border-r-8   border rounded-[10px] my-5 p-3 flex gap-5">
+                    <img class="w-fit h-full" src="../img/night4.png" alt="">
+                    <div class="text-text-color opacity-[0.7]  text-justify">
+                        <h3 class="font-bold text-black">Long Night of Museums</h3>
+                        <p class="mb-5">A single night where dozens (or hundreds) of museums open</p>
+                        <span class=" py-1 px-2 bg-[#d2ffd2] rounded-2xl font-semibold text-[#007d00] ">Ongoing</span>
+
+
+                    </div>
+                </div>
+                <div class="lates-event w-full  flex justify-between mt-20">
+                    <h3 class="font-semibold text-text-color">Lates Events </h3>
+                    <p class="text-main-color underline"><a href=""> View All</a></p>
+                </div>
+                <div
+                    class="card w-full h-35  border-r-main-color border-r-8   border rounded-[10px] my-5 p-3 flex gap-5">
+                    <img class="w-fit h-full" src="../img/lates1.png" alt="">
+                    <div class="text-text-color opacity-[0.7]  text-justify">
+                        <h3 class="font-bold text-black">Long Night of Museums</h3>
+                        <p class="mb-5">A single night where dozens (or hundreds) of museums open</p>
+                        <span class=" py-1 px-2 bg-[#d3e6ff] rounded-2xl font-semibold text-[#006eff] ">Ongoing</span>
+
+
+                    </div>
+                </div>
+                <div
+                    class="card w-full h-35  border-r-main-color border-r-8   border rounded-[10px] my-5 p-3 flex gap-5">
+                    <img class="w-fit h-full" src="../img/lates2.png" alt="">
+                    <div class="text-text-color opacity-[0.7]  text-justify">
+                        <h3 class="font-bold text-black">Long Night of Museums</h3>
+                        <p class="mb-5">A single night where dozens (or hundreds) of museums open</p>
+                        <span class=" py-1 px-2 bg-[#d3e6ff] rounded-2xl font-semibold text-[#006eff]  ">Ongoing</span>
+
+
+                    </div>
+                </div>
+                <div
+                    class="card w-full h-35  border-r-main-color border-r-8   border rounded-[10px] my-5 p-3 flex gap-5">
+                    <img class="w-fit h-full" src="../img/lates3.png" alt="">
+                    <div class="text-text-color opacity-[0.7]  text-justify">
+                        <h3 class="font-bold text-black">Long Night of Museums</h3>
+                        <p class="mb-5">A single night where dozens (or hundreds) of museums open</p>
+                        <span class=" py-1 px-2 bg-[#d2ffd2] rounded-2xl font-semibold text-[#007d00] ">Ongoing</span>
+
+
+                    </div>
+                </div>
+                <div
+                    class="card w-full h-35  border-r-main-color border-r-8   border rounded-[10px] my-5 p-3 flex gap-5">
+                    <img class="w-fit h-full" src="../img/lates4.png" alt="">
+                    <div class="text-text-color opacity-[0.7]  text-justify">
+                        <h3 class="font-bold text-black">Long Night of Museums</h3>
+                        <p class="mb-5">A single night where dozens (or hundreds) of museums open</p>
+                        <span class=" py-1 px-2 bg-[#d2ffd2] rounded-2xl font-semibold text-[#007d00] ">Ongoing</span>
+
+
+                    </div>
+                </div>
+
+
+            </section>
+
+        </section>
+    </main>
+    <footer class="w-full h-90 mt-10">
+        <div class="top-side  w-[93%] h-full mx-auto  py-8 flex mb-15">
+            <div class="logo-side w-[25%]">
+                <img width="80px" height="70px" src="../img/monty.png" alt="">
+                <p class="text-text-color opacity-[0.7] mt-3">Solid Stone, Eternal Memory</p>
+                <div class="flex gap-2 text-text-color my-3">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M14 9.3V12.2H16.6C16.8 12.2 16.9 12.4 16.9 12.6L16.5 14.5C16.5 14.6 16.3 14.7 16.2 14.7H14V22H11V14.8H9.3C9.1 14.8 9 14.7 9 14.5V12.6C9 12.4 9.1 12.3 9.3 12.3H11V9C11 7.3 12.3 6 14 6H16.7C16.9 6 17 6.1 17 6.3V8.7C17 8.9 16.9 9 16.7 9H14.3C14.1 9 14 9.1 14 9.3Z"
+                            stroke="#2e2e2e" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" />
+                        <path d="M15 22H9C4 22 2 20 2 15V9C2 4 4 2 9 2H15C20 2 22 4 22 9V15C22 20 20 22 15 22Z"
+                            stroke="#2e2e2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M2 8.5C2 5 4 3.5 7 3.5H17C20 3.5 22 5 22 8.5V15.5C22 19 20 20.5 17 20.5H7"
+                            stroke="#2e2e2e" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <path d="M17 9L13.87 11.5C12.84 12.32 11.15 12.32 10.12 11.5L7 9" stroke="#2e2e2e"
+                            stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" />
+                        <path d="M2 16.5H8" stroke="#2e2e2e" stroke-width="1.5" stroke-miterlimit="10"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                        <path d="M2 12.5H5" stroke="#2e2e2e" stroke-width="1.5" stroke-miterlimit="10"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </div>
+            </div>
+            <div class="explor-side w-[17%] ">
+                <h3 class="font-semibold text-2xl text-text-color opacity-[0.8]">Explore</h3>
+                <ul class="my-3 text-text-color opacity-[0.7]">
+                    <li class="my-2"><a href="">Homepage</a></li>
+                    <li><a href="">Events</a></li>
+                    <li class="my-2"><a href="">Museum</a></li>
+                    <li><a href="">About Us </a></li>
+                </ul>
+            </div>
+            <div class="address-side w-[40%]">
+                <h3 class="font-semibold text-2xl text-text-color opacity-[0.8]">Address</h3>
+                <ul class="my-3 text-text-color opacity-[0.7]">
+                    <li><a href="">#12, St 323, Sangkat Boeung Kak II, Khan Toul Kork, <br>Phnom Penh,Cambodia.</a></li>
+                </ul>
+                <h3 class="font-semibold text-2xl text-text-color opacity-[0.8]">Contact</h3>
+                <div class="mail flex gap-2 text-text-color opacity-[0.7] my-2">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M2 8.5C2 5 4 3.5 7 3.5H17C20 3.5 22 5 22 8.5V15.5C22 19 20 20.5 17 20.5H7"
+                            stroke="#2e2e2e" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <path d="M17 9L13.87 11.5C12.84 12.32 11.15 12.32 10.12 11.5L7 9" stroke="#2e2e2e"
+                            stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" />
+                        <path d="M2 16.5H8" stroke="#2e2e2e" stroke-width="1.5" stroke-miterlimit="10"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                        <path d="M2 12.5H5" stroke="#2e2e2e" stroke-width="1.5" stroke-miterlimit="10"
+                            stroke-linecap="round" stroke-linejoin="round" />
+
+                    </svg>
+                    Sela Monti12@gmail.com
+
+                </div>
+
+            </div>
+            <div class="sponser-side w-[20%]">
+                <h3 class="font-semibold text-2xl text-text-color opacity-[0.8]">Sponser</h3>
+                <div class="bank w-full flex  justify-between my-5">
+                    <img src="../img/kb.png" alt="" class="w-[40%]">
+                    <img src="../img/webcash.png" class="w-[40%]"> <br>
+                </div>
+                <img class="w-10" src="../img/PTC.png" alt="">
+
+            </div>
+        </div>
+        <div class="btt w-full">
+            <img src="../img/city.png" alt="">
+        </div>
+        <div class="red-footer w-full p-7 bg-main-color text-bg-body flex justify-center items-center">
+            <p>© 2025 Korea Software HRD Center | All Rights Reserved</p>
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
